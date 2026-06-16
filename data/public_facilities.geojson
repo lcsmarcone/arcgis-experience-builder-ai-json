@@ -1,0 +1,93 @@
+{
+  "type": "FeatureCollection",
+  "name": "equipamentos_publicos",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id_equipamento": "EQ-001",
+        "nome": "Centro Integrado Paulista",
+        "tipo": "Saude",
+        "municipio": "Sao Paulo",
+        "capacidade": 820,
+        "atendimentos_mes": 6120,
+        "status_operacional": "Ativo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-46.6333, -23.5505]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_equipamento": "EQ-002",
+        "nome": "Unidade Oeste de Atendimento",
+        "tipo": "Assistencia social",
+        "municipio": "Osasco",
+        "capacidade": 260,
+        "atendimentos_mes": 1740,
+        "status_operacional": "Ativo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-46.7917, -23.5329]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_equipamento": "EQ-003",
+        "nome": "Polo Carapicuiba Norte",
+        "tipo": "Educacao",
+        "municipio": "Carapicuiba",
+        "capacidade": 420,
+        "atendimentos_mes": 2110,
+        "status_operacional": "Ativo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-46.8356, -23.5226]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_equipamento": "EQ-004",
+        "nome": "Base Municipal Alphaville",
+        "tipo": "Seguranca",
+        "municipio": "Barueri",
+        "capacidade": 180,
+        "atendimentos_mes": 980,
+        "status_operacional": "Ativo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-46.8762, -23.4955]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_equipamento": "EQ-005",
+        "nome": "Centro Historico Parnaiba",
+        "tipo": "Cultura",
+        "municipio": "Santana de Parnaiba",
+        "capacidade": 140,
+        "atendimentos_mes": 520,
+        "status_operacional": "Reforma parcial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-46.9178, -23.4439]
+      }
+    }
+  ]
+}
+

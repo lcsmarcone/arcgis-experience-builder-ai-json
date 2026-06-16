@@ -1,0 +1,148 @@
+{
+  "type": "FeatureCollection",
+  "name": "municipios_demo",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "cod_ibge": "3550308",
+        "municipio": "Sao Paulo",
+        "uf": "SP",
+        "regiao": "Metropolitana",
+        "populacao": 12325232,
+        "area_km2": 1521.11,
+        "atendimentos_mes": 18450,
+        "renda_media": 4280.5,
+        "indice_vulnerabilidade": 0.34,
+        "status": "Prioridade media"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-46.826, -23.697],
+            [-46.826, -23.412],
+            [-46.365, -23.412],
+            [-46.365, -23.697],
+            [-46.826, -23.697]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cod_ibge": "3505708",
+        "municipio": "Barueri",
+        "uf": "SP",
+        "regiao": "Metropolitana",
+        "populacao": 279704,
+        "area_km2": 65.7,
+        "atendimentos_mes": 3260,
+        "renda_media": 5120.2,
+        "indice_vulnerabilidade": 0.22,
+        "status": "Monitoramento"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-46.930, -23.555],
+            [-46.930, -23.455],
+            [-46.795, -23.455],
+            [-46.795, -23.555],
+            [-46.930, -23.555]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cod_ibge": "3510609",
+        "municipio": "Carapicuiba",
+        "uf": "SP",
+        "regiao": "Metropolitana",
+        "populacao": 403183,
+        "area_km2": 34.55,
+        "atendimentos_mes": 4120,
+        "renda_media": 2680.0,
+        "indice_vulnerabilidade": 0.48,
+        "status": "Prioridade alta"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-46.875, -23.600],
+            [-46.875, -23.520],
+            [-46.760, -23.520],
+            [-46.760, -23.600],
+            [-46.875, -23.600]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cod_ibge": "3547304",
+        "municipio": "Santana de Parnaiba",
+        "uf": "SP",
+        "regiao": "Metropolitana",
+        "populacao": 158268,
+        "area_km2": 179.95,
+        "atendimentos_mes": 1910,
+        "renda_media": 4890.7,
+        "indice_vulnerabilidade": 0.29,
+        "status": "Monitoramento"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-47.000, -23.500],
+            [-47.000, -23.330],
+            [-46.820, -23.330],
+            [-46.820, -23.500],
+            [-47.000, -23.500]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cod_ibge": "3534401",
+        "municipio": "Osasco",
+        "uf": "SP",
+        "regiao": "Metropolitana",
+        "populacao": 743432,
+        "area_km2": 64.95,
+        "atendimentos_mes": 7380,
+        "renda_media": 3425.4,
+        "indice_vulnerabilidade": 0.41,
+        "status": "Prioridade media"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-46.835, -23.585],
+            [-46.835, -23.470],
+            [-46.690, -23.470],
+            [-46.690, -23.585],
+            [-46.835, -23.585]
+          ]
+        ]
+      }
+    }
+  ]
+}
+

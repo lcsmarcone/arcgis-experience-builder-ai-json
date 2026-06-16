@@ -1,0 +1,7 @@
+cod_ibge,municipio,uf,populacao,atendimentos_mes,equipamentos,indice_vulnerabilidade,renda_media,status
+3550308,Sao Paulo,SP,12325232,18450,1,0.34,4280.50,Prioridade media
+3505708,Barueri,SP,279704,3260,1,0.22,5120.20,Monitoramento
+3510609,Carapicuiba,SP,403183,4120,1,0.48,2680.00,Prioridade alta
+3547304,Santana de Parnaiba,SP,158268,1910,1,0.29,4890.70,Monitoramento
+3534401,Osasco,SP,743432,7380,1,0.41,3425.40,Prioridade media
+
